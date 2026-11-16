@@ -1,0 +1,16 @@
+IMAGENS DA PÁGINA DE VENDAS DO VETERINÁRIO EM WEBP · 15/11/2026 · para subir no GitHub
+
+O QUE TEM AQUI (19 arquivos)
+- 13 fotos do Pexels, iguais no português e no espanhol (foto-... e frente-...). Mesmos nomes da pasta assets, com .webp.
+- 6 telas do app: cada uma em duas versões, -pt (app em português) e -es (app em espanhol).
+  app-inicio-celular-pt/-es, app-calc-celular-pt/-es, app-etica-desktop-pt/-es.
+- Mesmo tamanho em pixels das originais. Qualidade 85 nas fotos (77 a 81 nas três mais pesadas, para não ficar maior que o jpg) e 90 nas telas do app, por causa do texto.
+- Total: 1.648 KB em webp contra 2.037 KB em jpg.
+
+COMO SUBIR
+- Suba os 19 arquivos numa pasta do GitHub, com estes nomes exatos (tudo minúsculo, sem espaço). Este LEIA-ME não precisa subir.
+
+DEPOIS DE SUBIR
+- Me mande o link de uma das imagens no GitHub. Eu troco os endereços nas duas páginas (o português usa as telas -pt e o espanhol as -es)
+  e confiro se cada link responde antes de te entregar.
+- Ainda falta a imagem de prévia do WhatsApp e do Facebook (og-veterinaria, 1200x630). Ela não existe ainda. Se quiser, eu faço.
